@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<!-- ITM tests suite running all the tests from src/test/java/TestCases/ folder -->
+<suite name="ITM Test Suite">
+    <listeners>
+        <listener class-name="ExtentReporter.Listeners"/>
+    </listeners>
+
+    <test name="TestCases suite">
+        <groups>
+            <run>
+                <include name="Smoke test case"/>
+                <include name="Sprint test case"/>
+            </run>
+        </groups>
+
+        <classes>
+                        <class name="TestCases.TC_01"/>
+        </classes>
+    </test>
+</suite>
